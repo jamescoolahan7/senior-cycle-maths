@@ -1078,3 +1078,49 @@ a.next-topic:hover {
     }
 
 }
+
+/* =========================================
+   RESOURCE CATEGORY HEADINGS
+========================================= */
+
+.resource-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.category-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    font-size: 21px;
+}
+
+.exam-icon {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.video-icon {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.worksheet-icon {
+    background: #fef3c7;
+    color: #d97706;
+}
+
+.interactive-icon {
+    background: #d1fae5;
+    color: #059669;
+}
+
+.notes-icon {
+    background: #ede9fe;
+    color: #7c3aed;
+}
