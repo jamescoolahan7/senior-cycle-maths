@@ -1,0 +1,1080 @@
+
+/* =========================================
+   SENIOR CYCLE MATHS
+   Shared Topic Page Styling
+========================================= */
+
+:root {
+    --topic-navy: #142b49;
+    --topic-blue: #2563eb;
+    --topic-light-blue: #eff6ff;
+    --topic-background: #f5f7fb;
+    --topic-white: #ffffff;
+    --topic-text: #334155;
+    --topic-muted: #64748b;
+    --topic-border: #e2e8f0;
+    --topic-purple: #7e22ce;
+    --topic-green: #15803d;
+    --topic-red: #dc2626;
+    --topic-radius: 14px;
+}
+
+
+/* =========================================
+   1. GENERAL LAYOUT
+========================================= */
+
+body:has(.topic-layout) {
+    background: var(--topic-background);
+}
+
+.topic-container {
+    width: 92%;
+    max-width: 1320px;
+    margin: 0 auto;
+}
+
+.topic-layout {
+    display: grid;
+    grid-template-columns: 250px minmax(0, 1fr);
+    gap: 30px;
+    align-items: start;
+    padding-top: 35px;
+    padding-bottom: 60px;
+}
+
+.topic-content {
+    min-width: 0;
+    color: var(--topic-text);
+}
+
+.topic-content p {
+    line-height: 1.8;
+}
+
+.topic-content ul,
+.topic-content ol {
+    padding-left: 25px;
+    line-height: 1.9;
+}
+
+.topic-content img,
+.topic-content svg {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* =========================================
+   2. TOPIC HERO
+========================================= */
+
+.topic-hero {
+    background: linear-gradient(
+        135deg,
+        #eff6ff,
+        #dbeafe
+    );
+    padding: 45px 0 55px;
+    border-bottom: 1px solid #dbeafe;
+}
+
+.breadcrumbs {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.85rem;
+    color: var(--topic-muted);
+    margin-bottom: 30px;
+}
+
+.breadcrumbs a {
+    color: var(--topic-blue);
+    text-decoration: none;
+}
+
+.breadcrumbs a:hover {
+    text-decoration: underline;
+}
+
+.topic-eyebrow {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: var(--topic-blue);
+    margin-bottom: 12px;
+}
+
+.topic-hero h1 {
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    line-height: 1.2;
+    color: var(--topic-navy);
+    margin: 0 0 18px;
+}
+
+.topic-description {
+    max-width: 800px;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: var(--topic-muted);
+    margin-bottom: 25px;
+}
+
+
+/* =========================================
+   3. LEVEL LABELS
+========================================= */
+
+.topic-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.level-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 7px 12px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.ol-badge {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.hl-badge {
+    background: #f3e8ff;
+    color: #7e22ce;
+}
+
+
+/* =========================================
+   4. STICKY SIDEBAR
+========================================= */
+
+.topic-sidebar {
+    position: sticky;
+    top: 100px;
+    max-height: calc(100vh - 120px);
+    overflow-y: auto;
+    background: var(--topic-white);
+    border: 1px solid var(--topic-border);
+    border-radius: var(--topic-radius);
+    padding: 22px;
+}
+
+.topic-sidebar h3 {
+    font-size: 1rem;
+    color: var(--topic-navy);
+    margin: 0 0 18px;
+}
+
+.topic-contents {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.topic-contents a {
+    display: block;
+    padding: 11px 12px;
+    color: var(--topic-muted);
+    text-decoration: none;
+    font-size: 0.88rem;
+    border-radius: 7px;
+    border-left: 3px solid transparent;
+    transition: background 0.2s, color 0.2s;
+}
+
+.topic-contents a:hover,
+.topic-contents a.active {
+    background: var(--topic-light-blue);
+    color: var(--topic-blue);
+    border-left-color: var(--topic-blue);
+}
+
+
+/* =========================================
+   5. QUICK ACCESS LINKS
+========================================= */
+
+.topic-quick-links {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.quick-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px 10px;
+    background: var(--topic-white);
+    border: 1px solid var(--topic-border);
+    border-radius: 12px;
+    color: var(--topic-navy);
+    text-align: center;
+    text-decoration: none;
+    font-size: 0.85rem;
+    transition: 0.2s ease;
+}
+
+.quick-link:hover {
+    transform: translateY(-3px);
+    border-color: var(--topic-blue);
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.08);
+}
+
+.quick-icon {
+    font-size: 1.7rem;
+}
+
+
+/* =========================================
+   6. TOPIC CONTENT SECTIONS
+========================================= */
+
+.topic-section {
+    background: var(--topic-white);
+    border: 1px solid var(--topic-border);
+    border-radius: var(--topic-radius);
+    padding: 32px;
+    margin-bottom: 25px;
+    scroll-margin-top: 110px;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.025);
+}
+
+.topic-section h2 {
+    color: var(--topic-navy);
+    font-size: 1.7rem;
+    line-height: 1.3;
+    margin: 0 0 12px;
+}
+
+.topic-section h3 {
+    color: var(--topic-navy);
+    font-size: 1.15rem;
+    margin: 25px 0 12px;
+}
+
+.topic-section h4 {
+    color: var(--topic-navy);
+    margin: 0 0 10px;
+}
+
+.topic-section p {
+    margin-bottom: 15px;
+}
+
+.section-description {
+    color: var(--topic-muted);
+    font-size: 0.95rem;
+    margin-bottom: 25px !important;
+}
+
+
+/* =========================================
+   7. DEFINITIONS AND INFORMATION
+========================================= */
+
+.definition-box,
+.information-box,
+.formula-box {
+    padding: 22px;
+    margin: 22px 0;
+    border-radius: 9px;
+}
+
+.definition-box {
+    background: #eff6ff;
+    border-left: 4px solid #2563eb;
+}
+
+.information-box {
+    background: #f1f5f9;
+    border-left: 4px solid #64748b;
+}
+
+.formula-box {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    text-align: center;
+}
+
+.definition-box p:last-child,
+.information-box p:last-child,
+.formula-box p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =========================================
+   8. HIGHER LEVEL CONTENT
+========================================= */
+
+.higher-extension {
+    background: #faf5ff;
+    border: 1px solid #e9d5ff;
+    border-left: 4px solid #9333ea;
+    padding: 24px;
+    border-radius: 10px;
+    margin-top: 25px;
+}
+
+.higher-extension h3 {
+    color: #7e22ce;
+    margin-top: 15px;
+}
+
+
+/* =========================================
+   9. MATHEMATICAL NOTATION
+========================================= */
+
+.topic-content mjx-container[display="true"] {
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 8px 0;
+    margin: 18px 0 !important;
+}
+
+.topic-content mjx-container {
+    color: inherit;
+}
+
+
+/* =========================================
+   10. WORKED EXAMPLES
+========================================= */
+
+.worked-example {
+    border: 1px solid #bfdbfe;
+    border-radius: 12px;
+    overflow: hidden;
+    margin: 22px 0;
+}
+
+.example-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    background: #eff6ff;
+    padding: 18px 22px;
+    border-bottom: 1px solid #bfdbfe;
+}
+
+.example-header h3 {
+    margin: 0;
+    color: #1d4ed8;
+}
+
+.example-question {
+    padding: 22px;
+    background: #ffffff;
+}
+
+.example-question p:last-child {
+    margin-bottom: 0;
+}
+
+.example-solution {
+    background: #f8fafc;
+    padding: 22px;
+    border-top: 1px solid var(--topic-border);
+}
+
+.final-answer {
+    background: #dbeafe;
+    color: #1e40af;
+    padding: 18px;
+    border-radius: 8px;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+/* =========================================
+   11. INTERACTIVE TOOLS
+========================================= */
+
+.interactive-tool {
+    background: #f8fafc;
+    border: 1px solid var(--topic-border);
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.interactive-tool h3 {
+    margin-top: 0;
+}
+
+.interactive-area {
+    background: #ffffff;
+    border: 1px dashed #cbd5e1;
+    border-radius: 10px;
+    padding: 25px;
+    min-height: 100px;
+    margin-top: 20px;
+}
+
+.interactive-tool input[type="range"] {
+    width: 100%;
+    accent-color: var(--topic-blue);
+    cursor: pointer;
+}
+
+.interactive-tool input[type="number"] {
+    max-width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 1rem;
+}
+
+
+/* =========================================
+   12. COMMON MISTAKES
+========================================= */
+
+.mistake-card {
+    border: 1px solid var(--topic-border);
+    border-radius: 10px;
+    padding: 22px;
+    margin-bottom: 20px;
+}
+
+.mistake-card h3 {
+    margin-top: 0;
+}
+
+.incorrect-method,
+.correct-method {
+    padding: 18px;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+.incorrect-method {
+    background: #fef2f2;
+    border-left: 4px solid #dc2626;
+}
+
+.incorrect-method h4 {
+    color: #b91c1c;
+}
+
+.correct-method {
+    background: #f0fdf4;
+    border-left: 4px solid #16a34a;
+}
+
+.correct-method h4 {
+    color: #15803d;
+}
+
+
+/* =========================================
+   13. PRACTICE QUESTION FILTERS
+========================================= */
+
+.practice-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 25px 0;
+}
+
+.filter-button {
+    padding: 10px 18px;
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    color: var(--topic-text);
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.filter-button:hover {
+    border-color: var(--topic-blue);
+    color: var(--topic-blue);
+}
+
+.filter-button.active {
+    background: var(--topic-blue);
+    border-color: var(--topic-blue);
+    color: #ffffff;
+}
+
+
+/* =========================================
+   14. PRACTICE QUESTIONS
+========================================= */
+
+.practice-question {
+    border: 1px solid var(--topic-border);
+    border-radius: 12px;
+    padding: 24px;
+    margin: 20px 0;
+    background: #ffffff;
+}
+
+.practice-question[hidden] {
+    display: none !important;
+}
+
+.question-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.question-header h3 {
+    margin: 0;
+}
+
+.answer-input {
+    width: 100%;
+    max-width: 350px;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 1rem;
+    margin: 10px 0;
+}
+
+.check-answer-button {
+    background: var(--topic-blue);
+    color: #ffffff;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.check-answer-button:hover {
+    background: #1d4ed8;
+}
+
+.answer-feedback {
+    margin-top: 12px;
+    font-weight: 600;
+}
+
+.answer-feedback.correct {
+    color: var(--topic-green);
+}
+
+.answer-feedback.incorrect {
+    color: var(--topic-red);
+}
+
+
+/* =========================================
+   15. REVEALABLE WORKED SOLUTIONS
+========================================= */
+
+.solution-details {
+    margin-top: 20px;
+    border: 1px solid #bfdbfe;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.solution-details summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    background: #eff6ff;
+    color: #1d4ed8;
+    padding: 15px 18px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    list-style: none;
+}
+
+.solution-details summary::-webkit-details-marker {
+    display: none;
+}
+
+.solution-details summary::after {
+    content: "+";
+    font-size: 1.3rem;
+}
+
+.solution-details[open] summary::after {
+    content: "−";
+}
+
+.solution-details summary:hover {
+    background: #dbeafe;
+}
+
+.solution-content {
+    padding: 22px;
+    background: #f8fafc;
+    border-top: 1px solid #bfdbfe;
+}
+
+
+/* =========================================
+   16. EXAM QUESTION TABLES
+========================================= */
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin: 25px 0;
+    border: 1px solid var(--topic-border);
+    border-radius: 10px;
+}
+
+.exam-table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+}
+
+.exam-table th {
+    background: var(--topic-navy);
+    color: #ffffff;
+    padding: 15px;
+    text-align: left;
+}
+
+.exam-table td {
+    padding: 15px;
+    border-bottom: 1px solid var(--topic-border);
+}
+
+.exam-table tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+.exam-table tbody tr:hover {
+    background: #eff6ff;
+}
+
+.exam-table a {
+    color: var(--topic-blue);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.exam-table a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   17. DOWNLOADABLE RESOURCES
+========================================= */
+
+.resource-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.download-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 20px;
+    border: 1px solid var(--topic-border);
+    border-radius: 10px;
+    transition: border-color 0.2s;
+}
+
+.download-card:hover {
+    border-color: #93c5fd;
+}
+
+.file-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 52px;
+    height: 62px;
+    background: #fef2f2;
+    color: #dc2626;
+    font-size: 0.8rem;
+    font-weight: 800;
+    border-radius: 8px;
+}
+
+.download-information {
+    flex: 1;
+    min-width: 0;
+}
+
+.download-information h3 {
+    margin: 0 0 7px;
+    font-size: 1rem;
+}
+
+.download-information p {
+    margin: 0;
+    color: var(--topic-muted);
+    font-size: 0.85rem;
+}
+
+.resource-status {
+    color: var(--topic-muted);
+    font-size: 0.8rem;
+    white-space: nowrap;
+}
+
+.download-button {
+    display: inline-block;
+    background: var(--topic-blue);
+    color: #ffffff;
+    padding: 10px 15px;
+    border-radius: 7px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.download-button:hover {
+    background: #1d4ed8;
+}
+
+
+/* =========================================
+   18. ADDITIONAL RESOURCES
+========================================= */
+
+.additional-resource-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.additional-resource-card {
+    padding: 22px;
+    border: 1px solid var(--topic-border);
+    border-radius: 10px;
+    background: #f8fafc;
+}
+
+.additional-resource-card > span {
+    font-size: 2rem;
+}
+
+.additional-resource-card h3 {
+    font-size: 1rem;
+    margin: 15px 0 10px;
+}
+
+.additional-resource-card p {
+    font-size: 0.85rem;
+    color: var(--topic-muted);
+    margin: 0;
+}
+
+.additional-resource-card a {
+    color: var(--topic-blue);
+}
+
+
+/* =========================================
+   19. PREVIOUS AND NEXT TOPICS
+========================================= */
+
+.topic-navigation {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin: 35px 0;
+}
+
+.previous-topic,
+.next-topic {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 25px;
+    background: #ffffff;
+    border: 1px solid var(--topic-border);
+    border-radius: 12px;
+    text-decoration: none;
+    color: var(--topic-navy);
+}
+
+.previous-topic span,
+.next-topic span {
+    font-size: 0.8rem;
+    color: var(--topic-muted);
+}
+
+.previous-topic strong,
+.next-topic strong {
+    color: var(--topic-blue);
+    font-size: 1rem;
+}
+
+.next-topic {
+    text-align: right;
+}
+
+a.previous-topic:hover,
+a.next-topic:hover {
+    border-color: var(--topic-blue);
+}
+
+.return-to-curriculum {
+    text-align: center;
+    margin: 35px 0;
+}
+
+
+/* =========================================
+   20. KEYBOARD ACCESSIBILITY
+========================================= */
+
+.topic-content a:focus-visible,
+.topic-content button:focus-visible,
+.topic-content input:focus-visible,
+.topic-content summary:focus-visible,
+.topic-sidebar a:focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   21. TABLET RESPONSIVENESS
+========================================= */
+
+@media (max-width: 1050px) {
+
+    .topic-layout {
+        grid-template-columns: 210px minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .topic-sidebar {
+        padding: 15px;
+    }
+
+    .topic-section {
+        padding: 25px;
+    }
+
+    .topic-quick-links {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .additional-resource-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* =========================================
+   22. MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 768px) {
+
+    .topic-container {
+        width: 94%;
+    }
+
+    .topic-hero {
+        padding: 30px 0;
+    }
+
+    .topic-hero h1 {
+        font-size: 2rem;
+    }
+
+    .topic-description {
+        font-size: 0.95rem;
+    }
+
+    .topic-layout {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding-top: 20px;
+    }
+
+    .topic-sidebar {
+        position: static;
+        max-height: none;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .topic-contents {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .topic-content {
+        width: 100%;
+    }
+
+    .topic-section {
+        padding: 20px;
+        scroll-margin-top: 90px;
+    }
+
+    .topic-section h2 {
+        font-size: 1.4rem;
+    }
+
+    .topic-quick-links {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .download-card {
+        flex-wrap: wrap;
+        padding: 16px;
+    }
+
+    .download-information {
+        flex-basis: calc(100% - 75px);
+    }
+
+    .download-button,
+    .resource-status {
+        margin-left: 70px;
+    }
+
+    .additional-resource-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .topic-navigation {
+        grid-template-columns: 1fr;
+    }
+
+    .next-topic {
+        text-align: left;
+    }
+
+}
+
+
+/* =========================================
+   23. SMALL MOBILE SCREENS
+========================================= */
+
+@media (max-width: 420px) {
+
+    .topic-quick-links {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .topic-section {
+        padding: 16px;
+    }
+
+    .practice-question,
+    .interactive-tool,
+    .mistake-card {
+        padding: 15px;
+    }
+
+    .topic-contents a {
+        font-size: 0.8rem;
+        padding: 9px;
+    }
+
+}
+
+
+/* =========================================
+   24. REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .topic-content *,
+    .topic-sidebar * {
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+
+    .quick-link:hover {
+        transform: none;
+    }
+
+}
+
+
+/* =========================================
+   25. PRINT STYLING
+========================================= */
+
+@media print {
+
+    .site-header,
+    .site-footer,
+    .topic-sidebar,
+    .topic-quick-links,
+    .topic-navigation,
+    .return-to-curriculum,
+    .practice-filters,
+    .check-answer-button {
+        display: none !important;
+    }
+
+    .topic-layout {
+        display: block;
+    }
+
+    .topic-container {
+        width: 100%;
+        max-width: none;
+    }
+
+    .topic-hero {
+        background: #ffffff;
+        padding: 15px 0;
+    }
+
+    .topic-section {
+        box-shadow: none;
+        border: none;
+        padding: 10px 0;
+    }
+
+    .worked-example,
+    .practice-question,
+    .formula-box {
+        break-inside: avoid;
+    }
+
+    body {
+        background: #ffffff;
+    }
+
+}

@@ -1,0 +1,2085 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Leaving Certificate Mathematics resources for the Fundamental Principle of Counting, including notes, examples and practice questions.">
+
+    <title>Fundamental Principle of Counting | Senior Cycle Maths</title>
+
+    <link rel="stylesheet" href="../../style.css">
+    <link rel="stylesheet" href="../../topic.css">
+
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['\\(', '\\)']],
+                displayMath: [['\\[', '\\]']]
+            }
+        };
+    </script>
+
+    <script defer
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+    </script>
+
+</head>
+
+<body>
+
+    <!-- WEBSITE NAVIGATION -->
+
+    <header class="site-header">
+
+        <nav class="navbar">
+
+            <a href="../../index.html" class="logo">
+                <span class="logo-symbol">∑</span>
+                Senior Cycle Maths
+            </a>
+
+            <div class="navigation">
+
+                <a href="../../index.html">Home</a>
+                <a href="../../index.html#curriculum">Curriculum</a>
+                <a href="../../index.html#practice">Practice</a>
+                <a href="../../index.html#exams">Exam Papers</a>
+                <a href="../../index.html#resources">Resources</a>
+                <a href="../../index.html#toolkit">Maths Toolkit</a>
+                <a href="../../index.html#about">About</a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- TOPIC HEADING -->
+
+        <section class="topic-hero">
+
+            <div class="topic-container">
+
+                <div class="breadcrumbs">
+
+                    <a href="../../index.html">Home</a>
+
+                    <span>›</span>
+
+                    <a href="../../index.html#curriculum">
+                        Curriculum
+                    </a>
+
+                    <span>›</span>
+
+                    <a href="index.html">
+                        Statistics and Probability
+                    </a>
+
+                    <span>›</span>
+
+                    <span>Fundamental Principle of Counting</span>
+
+                </div>
+
+                <span class="topic-eyebrow">
+                    STRAND 1 · 1.1 COUNTING
+                </span>
+
+                <h1>Fundamental Principle of Counting</h1>
+
+                <p class="topic-description">
+
+                    Explore how multiplication can be used
+                    to determine the total number of possible
+                    outcomes without listing every outcome individually.
+
+                </p>
+
+                <div class="topic-badges">
+
+                    <span class="level-badge ol-badge">
+                        Ordinary Level
+                    </span>
+
+                    <span class="level-badge hl-badge">
+                        Higher Level
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <div class="topic-container topic-layout">
+
+
+            <!-- SIDEBAR -->
+
+            <aside class="topic-sidebar">
+
+                <h3>On this page</h3>
+
+                <nav class="topic-contents">
+
+                    <a href="#notes">Topic Notes</a>
+                    <a href="#formulae">Key Formulae</a>
+                    <a href="#examples">Worked Examples</a>
+                    <a href="#interactive">Interactive Tools</a>
+                    <a href="#mistakes">Common Mistakes</a>
+                    <a href="#practice">Practice Questions</a>
+                    <a href="#exam-questions">Exam Questions</a>
+                    <a href="#downloads">Downloads</a>
+                    <a href="#additional-resources">
+                        Additional Resources
+                    </a>
+
+                </nav>
+
+            </aside>
+
+
+            <div class="topic-content">
+
+
+                <!-- QUICK ACCESS -->
+
+                <div class="topic-quick-links">
+
+                    <a href="#notes" class="quick-link">
+                        <span class="quick-icon">📖</span>
+                        <strong>Notes</strong>
+                    </a>
+
+                    <a href="#examples" class="quick-link">
+                        <span class="quick-icon">✏️</span>
+                        <strong>Examples</strong>
+                    </a>
+
+                    <a href="#practice" class="quick-link">
+                        <span class="quick-icon">📝</span>
+                        <strong>Practice</strong>
+                    </a>
+
+                    <a href="#exam-questions" class="quick-link">
+                        <span class="quick-icon">📋</span>
+                        <strong>Exam Questions</strong>
+                    </a>
+
+                    <a href="#downloads" class="quick-link">
+                        <span class="quick-icon">📥</span>
+                        <strong>Downloads</strong>
+                    </a>
+
+                </div>
+
+
+                <!-- SECTION 1: TOPIC NOTES -->
+
+                <section id="notes" class="topic-section">
+
+                    <h2>Topic Notes</h2>
+
+                    <h3>Introduction</h3>
+
+                    <p>
+
+                        Counting is an important area of mathematics
+                        that allows us to determine how many different
+                        outcomes are possible in a particular situation.
+
+                    </p>
+
+                    <p>
+
+                        When there are many possible outcomes,
+                        listing every outcome individually can
+                        become difficult and time-consuming.
+
+                        The fundamental principle of counting
+                        provides an efficient alternative.
+
+                    </p>
+
+
+                    <div class="definition-box">
+
+                        <h4>Fundamental Principle of Counting</h4>
+
+                        <p>
+
+                            If a task consists of two successive
+                            stages, with \(m\) possible choices
+                            for the first stage and \(n\) possible
+                            choices for every choice at the first
+                            stage, then the total number of
+                            possible outcomes is:
+
+                        </p>
+
+                        \[
+                            m \times n
+                        \]
+
+                        <p>
+
+                            This is also known as the
+                            multiplication principle.
+
+                        </p>
+
+                    </div>
+
+
+                    <h3>A Simple Example</h3>
+
+                    <p>
+
+                        Suppose you have three shirts and two
+                        pairs of trousers.
+
+                    </p>
+
+                    <ul>
+
+                        <li>Red, blue and green shirts.</li>
+
+                        <li>Black and grey trousers.</li>
+
+                    </ul>
+
+                    <p>
+
+                        Each shirt can be worn with either
+                        pair of trousers.
+
+                    </p>
+
+
+                    <div class="table-wrapper">
+
+                        <table class="exam-table"
+                               style="min-width: 0;">
+
+                            <thead>
+
+                                <tr>
+                                    <th>Shirt</th>
+                                    <th>Black Trousers</th>
+                                    <th>Grey Trousers</th>
+                                </tr>
+
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+                                    <td>Red</td>
+                                    <td>Red / Black</td>
+                                    <td>Red / Grey</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Blue</td>
+                                    <td>Blue / Black</td>
+                                    <td>Blue / Grey</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Green</td>
+                                    <td>Green / Black</td>
+                                    <td>Green / Grey</td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                    <p>
+
+                        There are six possible outfits.
+
+                        Instead of listing them individually,
+                        we can calculate:
+
+                    </p>
+
+                    \[
+                        3 \times 2 = 6
+                    \]
+
+
+                    <h3>More Than Two Stages</h3>
+
+                    <p>
+
+                        The fundamental principle of counting
+                        can be extended to any number of stages,
+                        provided the number of available choices
+                        at each stage is fixed for every valid
+                        sequence of previous choices.
+
+                    </p>
+
+                    <p>
+
+                        For example, a restaurant offers:
+
+                    </p>
+
+                    <ul>
+
+                        <li>3 starters</li>
+                        <li>5 main courses</li>
+                        <li>4 desserts</li>
+
+                    </ul>
+
+                    <p>
+
+                        The number of possible three-course meals is:
+
+                    </p>
+
+                    \[
+                        3 \times 5 \times 4 = 60
+                    \]
+
+
+                    <h3>Repetition Allowed</h3>
+
+                    <p>
+
+                        When repetition is allowed, an option
+                        can be selected more than once.
+
+                    </p>
+
+                    <p>
+
+                        A three-digit PIN uses the digits
+                        0 to 9. Each position has ten possible
+                        choices if digits may be repeated.
+
+                    </p>
+
+                    \[
+                        10 \times 10 \times 10 = 1000
+                    \]
+
+                    <p>
+
+                        There are 1000 possible PINs,
+                        including those beginning with zero.
+
+                    </p>
+
+
+                    <h3>Repetition Not Allowed</h3>
+
+                    <p>
+
+                        When repetition is not allowed,
+                        the number of available choices
+                        decreases as options are selected.
+
+                    </p>
+
+                    <p>
+
+                        For a three-digit PIN with no
+                        repeated digits:
+
+                    </p>
+
+                    \[
+                        10 \times 9 \times 8 = 720
+                    \]
+
+                    <p>
+
+                        There are 720 possible PINs.
+
+                    </p>
+
+
+                    <h3>Restrictions</h3>
+
+                    <p>
+
+                        Some counting problems contain
+                        restrictions that affect the
+                        available choices.
+
+                    </p>
+
+                    <p>
+
+                        For example, a three-digit number
+                        cannot begin with zero.
+
+                        If repetition is allowed:
+
+                    </p>
+
+                    \[
+                        9 \times 10 \times 10 = 900
+                    \]
+
+                    <p>
+
+                        The first digit has nine possible
+                        choices, while the remaining digits
+                        each have ten.
+
+                    </p>
+
+
+                    <div class="information-box">
+
+                        <h4>Multiplication or Addition?</h4>
+
+                        <p>
+
+                            Multiply when completing successive
+                            stages of a task with a fixed number
+                            of choices at each stage.
+
+                        </p>
+
+                        <p>
+
+                            Add when counting separate,
+                            mutually exclusive alternatives.
+
+                        </p>
+
+                        <p>
+
+                            For example, choosing one of four
+                            sandwiches and one of three drinks
+                            gives \(4 \times 3 = 12\) outcomes.
+
+                        </p>
+
+                        <p>
+
+                            Choosing either one sandwich
+                            or one drink gives
+                            \(4 + 3 = 7\) outcomes.
+
+                        </p>
+
+                    </div>
+
+
+                    <div class="higher-extension">
+
+                        <span class="level-badge hl-badge">
+                            Higher Level Extension
+                        </span>
+
+                        <h3>Combining Counting Cases</h3>
+
+                        <p>
+
+                            When the number of choices varies
+                            depending on earlier selections,
+                            divide the problem into separate,
+                            non-overlapping cases.
+
+                        </p>
+
+                        <p>
+
+                            Calculate the number of outcomes
+                            in each case using multiplication,
+                            then add the case totals.
+
+                        </p>
+
+                        <p>
+
+                            This technique is particularly
+                            useful when solving more complex
+                            counting and probability problems.
+
+                        </p>
+
+                    </div>
+
+                </section>
+
+
+                <!-- SECTION 2: KEY FORMULAE -->
+
+                <section id="formulae" class="topic-section">
+
+                    <h2>Key Formulae</h2>
+
+                    <div class="formula-box">
+
+                        <h4>Two Successive Stages</h4>
+
+                        \[
+                            N = m \times n
+                        \]
+
+                    </div>
+
+
+                    <div class="formula-box">
+
+                        <h4>Multiple Successive Stages</h4>
+
+                        \[
+                            N = n_1 \times n_2
+                            \times \cdots \times n_k
+                        \]
+
+                        <p>
+
+                            Each \(n_i\) represents the fixed
+                            number of available choices
+                            at stage \(i\).
+
+                        </p>
+
+                    </div>
+
+
+                    <div class="formula-box">
+
+                        <h4>Repeated Choices Allowed</h4>
+
+                        \[
+                            N = n^r
+                        \]
+
+                        <p>
+
+                            Where there are \(n\) choices
+                            for each of \(r\) positions.
+
+                        </p>
+
+                    </div>
+
+
+                    <div class="formula-box">
+
+                        <h4>Choices Without Repetition</h4>
+
+                        \[
+                            N = n(n-1)(n-2)
+                            \cdots(n-r+1)
+                        \]
+
+                        <p>
+
+                            Where \(r\) ordered selections
+                            are made from \(n\) distinct objects,
+                            with \(1 \leq r \leq n\).
+
+                        </p>
+
+                    </div>
+
+
+                    <div class="formula-box">
+
+                        <h4>Separate Non-Overlapping Cases</h4>
+
+                        \[
+                            N = N_1 + N_2 + \cdots + N_k
+                        \]
+
+                    </div>
+
+                </section>
+
+
+                <!-- SECTION 3: WORKED EXAMPLES -->
+
+                <section id="examples" class="topic-section">
+
+                    <h2>Worked Examples</h2>
+
+
+                    <!-- EXAMPLE 1 -->
+
+                    <article class="worked-example">
+
+                        <div class="example-header">
+
+                            <h3>Example 1 — Clothing</h3>
+
+                            <span class="level-badge ol-badge">
+                                OL &amp; HL
+                            </span>
+
+                        </div>
+
+                        <div class="example-question">
+
+                            <p>
+
+                                A student has 4 shirts,
+                                3 pairs of trousers and
+                                2 pairs of shoes.
+
+                                How many different outfits
+                                can be created?
+
+                            </p>
+
+                        </div>
+
+                        <div class="example-solution">
+
+                            <h4>Solution</h4>
+
+                            <p>
+
+                                Multiply the number of
+                                choices at each stage.
+
+                            </p>
+
+                            \[
+                                4 \times 3 \times 2 = 24
+                            \]
+
+                            <div class="final-answer">
+
+                                24 possible outfits
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- EXAMPLE 2 -->
+
+                    <article class="worked-example">
+
+                        <div class="example-header">
+
+                            <h3>Example 2 — Restaurant Menu</h3>
+
+                            <span class="level-badge ol-badge">
+                                OL &amp; HL
+                            </span>
+
+                        </div>
+
+                        <div class="example-question">
+
+                            <p>
+
+                                A restaurant offers 5 starters,
+                                7 main courses and 3 desserts.
+
+                                How many different three-course
+                                meals are possible?
+
+                            </p>
+
+                        </div>
+
+                        <div class="example-solution">
+
+                            <h4>Solution</h4>
+
+                            \[
+                                5 \times 7 \times 3 = 105
+                            \]
+
+                            <div class="final-answer">
+
+                                105 possible meals
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- EXAMPLE 3 -->
+
+                    <article class="worked-example">
+
+                        <div class="example-header">
+
+                            <h3>Example 3 — PIN Codes</h3>
+
+                            <span class="level-badge ol-badge">
+                                OL &amp; HL
+                            </span>
+
+                        </div>
+
+                        <div class="example-question">
+
+                            <p>
+
+                                How many four-digit PINs
+                                can be created using the
+                                digits 0 to 9 if repetition
+                                is allowed?
+
+                            </p>
+
+                        </div>
+
+                        <div class="example-solution">
+
+                            <h4>Solution</h4>
+
+                            <p>
+
+                                Each of the four positions
+                                has ten possible choices.
+
+                            </p>
+
+                            \[
+                                10 \times 10 \times 10
+                                \times 10
+                            \]
+
+                            \[
+                                = 10^4 = 10000
+                            \]
+
+                            <div class="final-answer">
+
+                                10,000 possible PINs
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- EXAMPLE 4 -->
+
+                    <article class="worked-example">
+
+                        <div class="example-header">
+
+                            <h3>Example 4 — No Repetition</h3>
+
+                            <span class="level-badge ol-badge">
+                                OL &amp; HL
+                            </span>
+
+                        </div>
+
+                        <div class="example-question">
+
+                            <p>
+
+                                How many three-letter codes
+                                can be formed using the
+                                26 letters of the alphabet
+                                if no letter may be repeated?
+
+                            </p>
+
+                        </div>
+
+                        <div class="example-solution">
+
+                            <h4>Solution</h4>
+
+                            <p>
+
+                                First letter: 26 choices.
+
+                            </p>
+
+                            <p>
+
+                                Second letter: 25 choices.
+
+                            </p>
+
+                            <p>
+
+                                Third letter: 24 choices.
+
+                            </p>
+
+                            \[
+                                26 \times 25 \times 24
+                                = 15600
+                            \]
+
+                            <div class="final-answer">
+
+                                15,600 possible codes
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- EXAMPLE 5 -->
+
+                    <article class="worked-example">
+
+                        <div class="example-header">
+
+                            <h3>Example 5 — Restricted Numbers</h3>
+
+                            <span class="level-badge hl-badge">
+                                HL Practice
+                            </span>
+
+                        </div>
+
+                        <div class="example-question">
+
+                            <p>
+
+                                How many three-digit even
+                                numbers can be formed using
+                                the digits 1, 2, 3, 4 and 5,
+                                without repetition?
+
+                            </p>
+
+                        </div>
+
+                        <div class="example-solution">
+
+                            <h4>Solution</h4>
+
+                            <p>
+
+                                <strong>Step 1:</strong>
+
+                                The units digit must be
+                                either 2 or 4.
+
+                                There are two choices.
+
+                            </p>
+
+                            <p>
+
+                                <strong>Step 2:</strong>
+
+                                Four digits remain available
+                                for the hundreds position.
+
+                            </p>
+
+                            <p>
+
+                                <strong>Step 3:</strong>
+
+                                Three digits remain available
+                                for the tens position.
+
+                            </p>
+
+                            \[
+                                2 \times 4 \times 3 = 24
+                            \]
+
+                            <div class="final-answer">
+
+                                24 possible even numbers
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- EXAMPLE 6 -->
+
+                    <article class="worked-example">
+
+                        <div class="example-header">
+
+                            <h3>Example 6 — Separate Cases</h3>
+
+                            <span class="level-badge hl-badge">
+                                HL Practice
+                            </span>
+
+                        </div>
+
+                        <div class="example-question">
+
+                            <p>
+
+                                How many three-digit even
+                                numbers can be formed using
+                                the digits 0, 1, 2, 3 and 4,
+                                without repetition?
+
+                            </p>
+
+                        </div>
+
+                        <div class="example-solution">
+
+                            <h4>Solution</h4>
+
+                            <p>
+
+                                <strong>Case 1:</strong>
+
+                                The units digit is zero.
+
+                            </p>
+
+                            \[
+                                1 \times 4 \times 3 = 12
+                            \]
+
+                            <p>
+
+                                <strong>Case 2:</strong>
+
+                                The units digit is 2 or 4.
+
+                                The hundreds digit cannot
+                                be zero or the selected
+                                units digit.
+
+                            </p>
+
+                            \[
+                                2 \times 3 \times 3 = 18
+                            \]
+
+                            <p>
+
+                                Add the two separate cases.
+
+                            </p>
+
+                            \[
+                                12 + 18 = 30
+                            \]
+
+                            <div class="final-answer">
+
+                                30 possible even numbers
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </section>
+
+
+                <!-- SECTION 4: INTERACTIVE TOOLS -->
+
+                <section id="interactive" class="topic-section">
+
+                    <h2>Interactive Tools</h2>
+
+                    <div class="interactive-tool">
+
+                        <h3>Counting Principle Calculator</h3>
+
+                        <p>
+
+                            Adjust the number of choices
+                            at each stage to explore how
+                            the total number of outcomes changes.
+
+                        </p>
+
+                        <div class="interactive-area">
+
+                            <label for="stage-one">
+
+                                Stage 1:
+
+                                <strong id="stage-one-value">
+                                    3
+                                </strong>
+
+                                choices
+
+                            </label>
+
+                            <input type="range"
+                                   id="stage-one"
+                                   min="1"
+                                   max="20"
+                                   value="3">
+
+                            <br><br>
+
+                            <label for="stage-two">
+
+                                Stage 2:
+
+                                <strong id="stage-two-value">
+                                    4
+                                </strong>
+
+                                choices
+
+                            </label>
+
+                            <input type="range"
+                                   id="stage-two"
+                                   min="1"
+                                   max="20"
+                                   value="4">
+
+                            <br><br>
+
+                            <label for="stage-three">
+
+                                Stage 3:
+
+                                <strong id="stage-three-value">
+                                    2
+                                </strong>
+
+                                choices
+
+                            </label>
+
+                            <input type="range"
+                                   id="stage-three"
+                                   min="1"
+                                   max="20"
+                                   value="2">
+
+
+                            <div class="formula-box">
+
+                                <h4>Total Possible Outcomes</h4>
+
+                                <p id="counting-calculation"
+                                   style="font-size: 1.3rem;">
+
+                                    3 × 4 × 2
+
+                                </p>
+
+                                <p id="counting-result"
+                                   aria-live="polite"
+                                   style="font-size: 2.5rem;
+                                          font-weight: 800;
+                                          color: #2563eb;">
+
+                                    24
+
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- SECTION 5: COMMON MISTAKES -->
+
+                <section id="mistakes" class="topic-section">
+
+                    <h2>Common Mistakes</h2>
+
+
+                    <article class="mistake-card">
+
+                        <h3>Adding Instead of Multiplying</h3>
+
+                        <p>
+
+                            A restaurant has 4 starters
+                            and 5 main courses.
+
+                            How many two-course meals
+                            are possible?
+
+                        </p>
+
+                        <div class="incorrect-method">
+
+                            <h4>✗ Incorrect</h4>
+
+                            \[
+                                4 + 5 = 9
+                            \]
+
+                        </div>
+
+                        <div class="correct-method">
+
+                            <h4>✓ Correct</h4>
+
+                            \[
+                                4 \times 5 = 20
+                            \]
+
+                        </div>
+
+                        <p>
+
+                            Each starter can be paired
+                            with every main course.
+
+                        </p>
+
+                    </article>
+
+
+                    <article class="mistake-card">
+
+                        <h3>Ignoring Repetition Restrictions</h3>
+
+                        <p>
+
+                            Form a three-digit PIN
+                            without repeated digits.
+
+                        </p>
+
+                        <div class="incorrect-method">
+
+                            <h4>✗ Incorrect</h4>
+
+                            \[
+                                10 \times 10 \times 10
+                                = 1000
+                            \]
+
+                        </div>
+
+                        <div class="correct-method">
+
+                            <h4>✓ Correct</h4>
+
+                            \[
+                                10 \times 9 \times 8
+                                = 720
+                            \]
+
+                        </div>
+
+                        <p>
+
+                            Each selected digit becomes
+                            unavailable for later positions.
+
+                        </p>
+
+                    </article>
+
+
+                    <article class="mistake-card">
+
+                        <h3>Forgetting About Leading Zero</h3>
+
+                        <p>
+
+                            How many three-digit numbers
+                            can be formed if repetition
+                            is allowed?
+
+                        </p>
+
+                        <div class="incorrect-method">
+
+                            <h4>✗ Incorrect</h4>
+
+                            \[
+                                10 \times 10 \times 10
+                                = 1000
+                            \]
+
+                        </div>
+
+                        <div class="correct-method">
+
+                            <h4>✓ Correct</h4>
+
+                            \[
+                                9 \times 10 \times 10
+                                = 900
+                            \]
+
+                        </div>
+
+                        <p>
+
+                            Unlike a PIN, a three-digit
+                            number cannot begin with zero.
+
+                        </p>
+
+                    </article>
+
+                </section>
+
+
+                <!-- SECTION 6: PRACTICE QUESTIONS -->
+
+                <section id="practice" class="topic-section">
+
+                    <h2>Practice Questions</h2>
+
+                    <p class="section-description">
+
+                        Enter your answers or reveal
+                        the fully worked solutions.
+
+                    </p>
+
+                    <div class="practice-filters">
+
+                        <button type="button"
+                                class="filter-button active"
+                                data-filter="all"
+                                aria-pressed="true">
+
+                            All Questions
+
+                        </button>
+
+                        <button type="button"
+                                class="filter-button"
+                                data-filter="ol"
+                                aria-pressed="false">
+
+                            Ordinary Level
+
+                        </button>
+
+                        <button type="button"
+                                class="filter-button"
+                                data-filter="hl"
+                                aria-pressed="false">
+
+                            Higher Level
+
+                        </button>
+
+                    </div>
+
+
+                    <!-- QUESTION 1 -->
+
+                    <article class="practice-question"
+                             data-level="both"
+                             data-answer="12"
+                             data-exact="true">
+
+                        <div class="question-header">
+
+                            <h3>Question 1</h3>
+
+                            <span class="level-badge ol-badge">
+                                OL &amp; HL
+                            </span>
+
+                        </div>
+
+                        <p>
+
+                            A café offers 4 sandwiches
+                            and 3 drinks.
+
+                            How many sandwich-and-drink
+                            combinations are possible?
+
+                        </p>
+
+                        <input type="text"
+                               class="answer-input"
+                               aria-label="Answer to question 1"
+                               placeholder="Enter your answer">
+
+                        <button type="button"
+                                class="check-answer-button">
+
+                            Check Answer
+
+                        </button>
+
+                        <p class="answer-feedback"></p>
+
+                        <details class="solution-details">
+
+                            <summary>Reveal Worked Solution</summary>
+
+                            <div class="solution-content">
+
+                                \[
+                                    4 \times 3 = 12
+                                \]
+
+                                <p>12 possible combinations.</p>
+
+                            </div>
+
+                        </details>
+
+                    </article>
+
+
+                    <!-- QUESTION 2 -->
+
+                    <article class="practice-question"
+                             data-level="both"
+                             data-answer="60"
+                             data-exact="true">
+
+                        <div class="question-header">
+
+                            <h3>Question 2</h3>
+
+                            <span class="level-badge ol-badge">
+                                OL &amp; HL
+                            </span>
+
+                        </div>
+
+                        <p>
+
+                            A student has 5 shirts,
+                            4 pairs of trousers and
+                            3 pairs of shoes.
+
+                            How many outfits are possible?
+
+                        </p>
+
+                        <input type="text"
+                               class="answer-input"
+                               aria-label="Answer to question 2"
+                               placeholder="Enter your answer">
+
+                        <button type="button"
+                                class="check-answer-button">
+
+                            Check Answer
+
+                        </button>
+
+                        <p class="answer-feedback"></p>
+
+                        <details class="solution-details">
+
+                            <summary>Reveal Worked Solution</summary>
+
+                            <div class="solution-content">
+
+                                \[
+                                    5 \times 4 \times 3 = 60
+                                \]
+
+                            </div>
+
+                        </details>
+
+                    </article>
+
+
+                    <!-- QUESTION 3 -->
+
+                    <article class="practice-question"
+                             data-level="both"
+                             data-answer="100000"
+                             data-exact="true">
+
+                        <div class="question-header">
+
+                            <h3>Question 3</h3>
+
+                            <span class="level-badge ol-badge">
+                                OL &amp; HL
+                            </span>
+
+                        </div>
+
+                        <p>
+
+                            How many five-digit PINs
+                            are possible if repetition
+                            is allowed?
+
+                        </p>
+
+                        <input type="text"
+                               class="answer-input"
+                               aria-label="Answer to question 3"
+                               placeholder="Enter your answer">
+
+                        <button type="button"
+                                class="check-answer-button">
+
+                            Check Answer
+
+                        </button>
+
+                        <p class="answer-feedback"></p>
+
+                        <details class="solution-details">
+
+                            <summary>Reveal Worked Solution</summary>
+
+                            <div class="solution-content">
+
+                                \[
+                                    10^5 = 100000
+                                \]
+
+                            </div>
+
+                        </details>
+
+                    </article>
+
+
+                    <!-- QUESTION 4 -->
+
+                    <article class="practice-question"
+                             data-level="both"
+                             data-answer="5040"
+                             data-exact="true">
+
+                        <div class="question-header">
+
+                            <h3>Question 4</h3>
+
+                            <span class="level-badge ol-badge">
+                                OL &amp; HL
+                            </span>
+
+                        </div>
+
+                        <p>
+
+                            How many four-digit PINs
+                            can be formed without
+                            repeating any digit?
+
+                        </p>
+
+                        <input type="text"
+                               class="answer-input"
+                               aria-label="Answer to question 4"
+                               placeholder="Enter your answer">
+
+                        <button type="button"
+                                class="check-answer-button">
+
+                            Check Answer
+
+                        </button>
+
+                        <p class="answer-feedback"></p>
+
+                        <details class="solution-details">
+
+                            <summary>Reveal Worked Solution</summary>
+
+                            <div class="solution-content">
+
+                                \[
+                                    10 \times 9 \times 8
+                                    \times 7 = 5040
+                                \]
+
+                            </div>
+
+                        </details>
+
+                    </article>
+
+
+                    <!-- QUESTION 5 -->
+
+                    <article class="practice-question"
+                             data-level="hl"
+                             data-answer="60"
+                             data-exact="true">
+
+                        <div class="question-header">
+
+                            <h3>Question 5</h3>
+
+                            <span class="level-badge hl-badge">
+                                HL Practice
+                            </span>
+
+                        </div>
+
+                        <p>
+
+                            How many three-digit odd numbers
+                            can be formed using the digits
+                            1, 2, 3, 4, 5 and 6
+                            without repetition?
+
+                        </p>
+
+                        <input type="text"
+                               class="answer-input"
+                               aria-label="Answer to question 5"
+                               placeholder="Enter your answer">
+
+                        <button type="button"
+                                class="check-answer-button">
+
+                            Check Answer
+
+                        </button>
+
+                        <p class="answer-feedback"></p>
+
+                        <details class="solution-details">
+
+                            <summary>Reveal Worked Solution</summary>
+
+                            <div class="solution-content">
+
+                                <p>
+
+                                    Units digit: 3 choices
+                                    (1, 3 or 5).
+
+                                </p>
+
+                                <p>
+
+                                    Hundreds digit: 5 choices.
+
+                                </p>
+
+                                <p>
+
+                                    Tens digit: 4 choices.
+
+                                </p>
+
+                                \[
+                                    3 \times 5 \times 4 = 60
+                                \]
+
+                            </div>
+
+                        </details>
+
+                    </article>
+
+
+                    <!-- QUESTION 6 -->
+
+                    <article class="practice-question"
+                             data-level="hl"
+                             data-answer="4536"
+                             data-exact="true">
+
+                        <div class="question-header">
+
+                            <h3>Question 6</h3>
+
+                            <span class="level-badge hl-badge">
+                                HL Practice
+                            </span>
+
+                        </div>
+
+                        <p>
+
+                            How many four-digit numbers
+                            can be formed using the
+                            digits 0 to 9 without repetition?
+
+                        </p>
+
+                        <input type="text"
+                               class="answer-input"
+                               aria-label="Answer to question 6"
+                               placeholder="Enter your answer">
+
+                        <button type="button"
+                                class="check-answer-button">
+
+                            Check Answer
+
+                        </button>
+
+                        <p class="answer-feedback"></p>
+
+                        <details class="solution-details">
+
+                            <summary>Reveal Worked Solution</summary>
+
+                            <div class="solution-content">
+
+                                <p>
+
+                                    The first digit cannot
+                                    be zero.
+
+                                </p>
+
+                                \[
+                                    9 \times 9 \times 8
+                                    \times 7 = 4536
+                                \]
+
+                            </div>
+
+                        </details>
+
+                    </article>
+
+                </section>
+
+
+                <!-- SECTION 7: EXAM QUESTIONS -->
+
+                <section id="exam-questions"
+                         class="topic-section">
+
+                    <h2>Leaving Certificate Exam Questions</h2>
+
+                    <p>
+
+                        Relevant past examination questions
+                        and official marking schemes
+                        will be added to this section.
+
+                    </p>
+
+                    <h3>Original Exam-Style Question</h3>
+
+                    <article class="practice-question">
+
+                        <p>
+
+                            A school creates identification
+                            codes consisting of two letters
+                            followed by three digits.
+
+                        </p>
+
+                        <p>
+
+                            There are 26 available letters
+                            and 10 available digits.
+
+                        </p>
+
+                        <ol type="a">
+
+                            <li>
+
+                                Calculate the number of
+                                possible codes if repetition
+                                is allowed.
+
+                            </li>
+
+                            <li>
+
+                                Calculate the number of
+                                possible codes if neither
+                                letters nor digits may
+                                be repeated.
+
+                            </li>
+
+                            <li>
+
+                                Calculate the number of
+                                possible codes if repetition
+                                is allowed but the first
+                                letter must be A.
+
+                            </li>
+
+                        </ol>
+
+                        <details class="solution-details">
+
+                            <summary>Reveal Worked Solution</summary>
+
+                            <div class="solution-content">
+
+                                <h4>Part (a)</h4>
+
+                                \[
+                                    26^2 \times 10^3
+                                    = 676000
+                                \]
+
+                                <h4>Part (b)</h4>
+
+                                \[
+                                    26 \times 25 \times
+                                    10 \times 9 \times 8
+                                \]
+
+                                \[
+                                    = 468000
+                                \]
+
+                                <h4>Part (c)</h4>
+
+                                \[
+                                    1 \times 26 \times
+                                    10 \times 10 \times 10
+                                \]
+
+                                \[
+                                    = 26000
+                                \]
+
+                            </div>
+
+                        </details>
+
+                    </article>
+
+                </section>
+
+
+                <!-- SECTION 8: DOWNLOADS -->
+
+                <section id="downloads" class="topic-section">
+
+                    <h2>Downloadable Resources</h2>
+
+                    <p class="section-description">
+
+                        Free printable notes, worksheets
+                        and revision materials.
+
+                    </p>
+
+                    <div class="resource-list"
+                         id="counting-resources">
+
+                    </div>
+
+                </section>
+
+
+                <!-- SECTION 9: ADDITIONAL RESOURCES -->
+
+                <section id="additional-resources"
+                         class="topic-section">
+
+                    <h2>Additional Resources</h2>
+
+                    <div class="additional-resource-grid">
+
+                        <article class="additional-resource-card">
+
+                            <span>🎥</span>
+
+                            <h3>Video Explanations</h3>
+
+                            <p>
+
+                                Recommended videos
+                                coming soon.
+
+                            </p>
+
+                        </article>
+
+                        <article class="additional-resource-card">
+
+                            <span>📚</span>
+
+                            <h3>Textbook References</h3>
+
+                            <p>
+
+                                Text &amp; Tests 3
+                                and Text &amp; Tests 4.
+
+                                Relevant references
+                                coming soon.
+
+                            </p>
+
+                        </article>
+
+                        <article class="additional-resource-card">
+
+                            <span>🌐</span>
+
+                            <h3>Useful Websites</h3>
+
+                            <p>
+
+                                <a href="https://www.examinations.ie/"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+
+                                    State Examinations Commission
+
+                                </a>
+
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                </section>
+
+
+                <!-- TOPIC NAVIGATION -->
+
+                <div class="topic-navigation">
+
+                    <a href="index.html"
+                       class="previous-topic">
+
+                        <span>← Back to Strand</span>
+
+                        <strong>
+                            Statistics and Probability
+                        </strong>
+
+                    </a>
+
+                    <div class="next-topic">
+
+                        <span>Next Topic → Coming Soon</span>
+
+                        <strong>
+                            Systematic Listing of Outcomes
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <div class="return-to-curriculum">
+
+                    <a href="index.html"
+                       class="btn btn-secondary">
+
+                        ← Return to Statistics and Probability
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <h3>∑ Senior Cycle Maths</h3>
+
+        <p>
+
+            Free, accessible mathematics resources
+            for Leaving Certificate students.
+
+        </p>
+
+    </footer>
+
+
+    <!-- SHARED JAVASCRIPT -->
+
+    <script src="../../script.js"></script>
+
+    <script src="../../topic.js"></script>
+
+
+    <!-- TOPIC-SPECIFIC JAVASCRIPT -->
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const stageOne =
+                document.getElementById("stage-one");
+
+            const stageTwo =
+                document.getElementById("stage-two");
+
+            const stageThree =
+                document.getElementById("stage-three");
+
+
+            function updateCountingCalculator() {
+
+                const a = Number(stageOne.value);
+
+                const b = Number(stageTwo.value);
+
+                const c = Number(stageThree.value);
+
+                document.getElementById(
+                    "stage-one-value"
+                ).textContent = a;
+
+                document.getElementById(
+                    "stage-two-value"
+                ).textContent = b;
+
+                document.getElementById(
+                    "stage-three-value"
+                ).textContent = c;
+
+                document.getElementById(
+                    "counting-calculation"
+                ).textContent =
+                    `${a} × ${b} × ${c}`;
+
+                document.getElementById(
+                    "counting-result"
+                ).textContent =
+                    (a * b * c).toLocaleString("en-IE");
+
+            }
+
+
+            stageOne.addEventListener(
+                "input",
+                updateCountingCalculator
+            );
+
+            stageTwo.addEventListener(
+                "input",
+                updateCountingCalculator
+            );
+
+            stageThree.addEventListener(
+                "input",
+                updateCountingCalculator
+            );
+
+            updateCountingCalculator();
+
+
+            const resources = [
+
+                [
+                    "Comprehensive Topic Notes",
+                    "Detailed explanations and worked examples."
+                ],
+
+                [
+                    "Quick Revision Notes",
+                    "A concise summary of key concepts."
+                ],
+
+                [
+                    "Ordinary Level Worksheet",
+                    "Ordinary Level practice questions."
+                ],
+
+                [
+                    "Ordinary Level Solutions",
+                    "Fully worked worksheet solutions."
+                ],
+
+                [
+                    "Higher Level Worksheet",
+                    "Higher Level practice questions."
+                ],
+
+                [
+                    "Higher Level Solutions",
+                    "Fully worked worksheet solutions."
+                ],
+
+                [
+                    "Exam Question Booklet",
+                    "Topic-specific examination practice."
+                ],
+
+                [
+                    "Exam Question Solutions",
+                    "Detailed examination solutions."
+                ]
+
+            ];
+
+
+            const resourceContainer =
+                document.getElementById("counting-resources");
+
+            resources.forEach(resource => {
+
+                const card = document.createElement("article");
+
+                card.className = "download-card";
+
+                card.innerHTML = `
+
+                    <span class="file-icon">PDF</span>
+
+                    <div class="download-information">
+
+                        <h3>${resource[0]}</h3>
+
+                        <p>${resource[1]}</p>
+
+                    </div>
+
+                    <span class="resource-status">
+                        Coming soon
+                    </span>
+
+                `;
+
+                resourceContainer.appendChild(card);
+
+            });
+
+        });
+
+    </script>
+
+</body>
+
+</html>
